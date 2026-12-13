@@ -616,3 +616,7 @@ done:
     va_end(ap);
     return matched;
 }
+
+int getc(FILE *stream){
+	return fgetc(stream);
+}

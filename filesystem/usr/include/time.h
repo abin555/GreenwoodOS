@@ -29,5 +29,7 @@ time_t time(time_t *tloc);
 
 struct tm *localtime(const time_t *timep);
 struct tm *gmtime(const time_t *timep);
+time_t mktime(struct tm *time);
+double difftime(time_t time1, time_t time0);
 
 #endif

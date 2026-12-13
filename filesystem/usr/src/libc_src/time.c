@@ -151,3 +151,8 @@ struct tm *localtime(const time_t *timep)
     localtime_tm.tm_zone   = NULL; /* set if your OS has a timezone name */
     return &localtime_tm;
 }
+
+double difftime(time_t time1, time_t time0)
+{
+	return (double)time1 - (double)time0;
+}

@@ -25,14 +25,6 @@ typedef unsigned short _Wchart;
 #define _NULL	(void *)0
 typedef int _Ptrdifft;
 typedef unsigned int _Sizet;
-		/* setjmp properties */
-#define _NSETJMP	10
-#define _Setjmp(env)	setjmp(env)
-#ifdef __cplusplus
-extern "C" int setjmp(int *);
-#else
-int setjmp(int *);
-#endif
 		/* signal properties */
 #define _SIGABRT	22
 #define _SIGMAX		32

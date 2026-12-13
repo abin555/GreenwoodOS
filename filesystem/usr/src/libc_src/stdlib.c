@@ -418,3 +418,8 @@ void qsort(void *base, size_t nmemb, size_t size,
     qsort(arr,  left_nmemb,  size, compar);
     qsort(left, right_nmemb, size, compar);
 }
+
+char *getenv(const char *name){
+  (void) name;
+  return NULL;
+}

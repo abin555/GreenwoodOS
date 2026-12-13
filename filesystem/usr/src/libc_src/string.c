@@ -428,3 +428,7 @@ char *strpbrk(const char *s, const char *accept)
                 return (char *)s;
     return NULL;
 }
+
+char *_Strerror(int err, char *buf){
+  return "ERROR HAPPENED";
+}

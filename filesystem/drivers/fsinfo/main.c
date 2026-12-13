@@ -20,7 +20,9 @@ int print_fs_infO(char *buf, int offset, int max, struct VFS_Inode *inode){
         return offset + snprintf(buf + offset, max - offset, "INVALID VFS ENTRY\n");
     }
     struct VFS_RootInterface *interface = inode->interface;
-    printf("/%c - %s\n", interface->vfsLetter, interface->fs_label);
+    printf("/%c - %s\n", 
+        interface->drive == NULL ? interface->vfsLetter : interface->drive->identity, 
+        interface->fs_label);
     return offset + snprintf(buf + offset, max - offset,
         "/%c - %s\n",
         interface->drive == NULL ? interface->vfsLetter : interface->drive->identity,

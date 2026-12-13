@@ -36,6 +36,8 @@ size_t fread(void *ptr, size_t size, size_t n, FILE *stream);
 size_t fwrite(const void *ptr, size_t size, size_t n, FILE *stream);
 int feof(FILE *stream);
 
+FILE *tmpfile();
+
 int printf(const char *format, ...);
 int sprintf(char *str, const char *format, ...);
 int snprintf(char *str, size_t size, const char *format, ...);
@@ -59,6 +61,7 @@ void perror(const char *s);
 
 int remove(const char *path);
 
+int getc(FILE *stream);
 int ungetc(int c, FILE *stream);
 
 int sscanf(const char *str, const char *format, ...);
@@ -69,5 +72,12 @@ int fileno(FILE *stream);
 int vfprintf(FILE *stream, const char *format, va_list apq);
 int vsprintf(const char *str, const char *format, va_list apq);
 
+void clearerr(FILE*);
+
+#define _IOFBF	0	/* fully buffered */
+#define _IOLBF	1	/* line buffered */
+#define _IONBF	2	/* unbuffered */
+
+int setvbuf(FILE *, char *, int, size_t);
 
 #endif
